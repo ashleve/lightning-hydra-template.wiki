@@ -1,6 +1,3 @@
-
-## Hyperparameter Search
-
 Defining hyperparameter optimization is as easy as adding new config file to [configs/hparams_search](https://github.com/ashleve/lightning-hydra-template/tree/main/configs/hparams_search).
 
 ```yaml
